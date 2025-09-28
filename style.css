@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: bhoot;
+    src: url(./Megasord-Regular.ttf);
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+.name {
+    text-align: center;
+    background-color: #1a2434;
+    color: white;
+    padding-bottom: 30px;
+    /* padding-top: 40px; */
+    text-transform: uppercase;
+
+}
+
+.name h1 {
+    font-family: bhoot;
+    font-size: 90px;
+}
+
+/* .name p{
+    
+} */
+
+.about {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: -60px;
+    font-style: oblique;
+
+}
+
+.about p {
+    font-family: "Roboto", sans-serif;
+    text-transform: capitalize;
+    font-weight: 300;
+}
+
+.main-bottom {
+    width: 100%;
+    background-color: #f2f2f3;
+    padding: 2px;
+}
+
+.main-bottom .box1 {
+    background-color: #ffff;
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+
+    font-family: "Roboto";
+    padding: 40px 32px;
+}
+
+.box1 h3 {
+    text-transform: uppercase;
+}
+
+.box1 p {
+    font-size: 15px;
+    font-weight: 300;
+    padding-top: 20px;
+}
+
+.main-bottom .box2 {
+    background-color: #daf0ff;
+    
+    width: 80%;
+    margin: 30px auto;
+    text-align: center;
+
+    font-family: "Roboto";
+    padding: 40px 32px;
+
+}
+.box2 h3 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+.box2 p {
+    font-size: 15px;
+    font-weight: 300;
+    padding: 16px;
+}
+.main-bottom .box2 p {
+
+    background-color: #ffff;
+    margin-bottom: 10px;
+
+}
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    /* text-transform: uppercase; */
+    font-family: "Roboto";
+    font-size: 12px;
+    padding: 22px;
+}
+.footer p{
+    text-transform: uppercase;
+}
